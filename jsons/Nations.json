@@ -14,25 +14,19 @@
 		"introduction": "Who are you? Whoever you are, do not even try to attack us. We were always allies of Eurasia.",
 		
 		"neutralHello": "What is your proposal for our glorious nation?",
-		//"neutralLetsHearIt": ["Go on.","What do you say?","You may begin."],
-		//"neutralNo": ["We absolutely refuse.","No!","I refuse."],
-		//"neutralYes": ["Very good.","Of course, yes.","That is very good."],
 
 		"hateHello": "What do you want now?",
-		//"hateLetsHearIt": ["Speak!","What do you say?","Go on."],
-		//"hateNo": ["That is not possible!","We are not agreeing to that!","I beg your pardon?"],
-		//"hateYes": ["That is fine.","That is good enough.","Very well..."],
 		
 		"afterPeace": "We do not know what you are talking about. We were never at war with you.",
 		"tradeRequest": "Oceania offers you this offer of good will.",
 		"denounced": "Your denunciation is not acknowledged by us.",
-		"declaringfriendship": "We were always allies!",
+		"declaringFriendship": "We were always allies!",
 
 		"outerColor": [181, 43, 50],
 		"innerColor": [32, 32, 32],
-		"unique": "WAR_IS_PEACE",
-		"uniques": "[+5 Production] [in all cities]",
-		"cities": ["London", "Washington", "Brasilia", "Jakarta", "Belfast", "New York"] 
+		"uniqueName": "WAR_IS_PEACE",
+		"uniques": ["[+5 Production] [in all cities]"],
+		"cities": ["London", "Washington", "Brasilia", "Jakarta", "Belfast", "New York"],
 		"spyNames": ["James", "Scarlett", "Mycroft", "Charlotte", "Gwendolyn", "Mr. Eks", "Dr. Grey", "Andrew", "Scott", "Anne"]
 	}
 ]
