@@ -1,20 +1,19 @@
 [
 	{
-		"name": "Aliens",
-		"leaderName": "Zyxxyz",
-		"adjective": ["alien"],
-		"startBias": ["Snow"],
+		"name": "Oceania",
+		"leaderName": "Big Brother",
+		"adjective": ["Oceanian"],
 		"preferredVictoryType": "Scientific",
 		
-		"startIntroPart1": "We come in peace!",
-		"startIntroPart2": "This is an overpowered joke nation just as an example for the mods feature. Set Phasers to Obliterate!!",
+		"startIntroPart1": "BIG BROTHER IS WATCHING YOU!",
+		"startIntroPart2": "All hail you - Big Brother. Your leadership will undoubtetly lead us to prosperity and peace. WAR IS PEACE! FREEDOM IS SLAVERY! IGNORANCE IS STRENGTH!",
 		
-		"declaringWar": "Resistance is futile! Prepare to be assimilated!",
-		"attacked": "You want to play? Very funny!",
-		"defeated": "How is it possible that those Apes hurt us? The galactic senate will take care of them.",
-		"introduction": "As superior galactic entities, you are not worthy of our attention.",
+		"declaringWar": "Your futile existence is a disgrace for this world! Prepare to meet your fate!",
+		"attacked": "You believe your puny army will defeat mighty Oceania?",
+		"defeated": "What? Oceania cannot fall, this is impossible!",
+		"introduction": "Who are you? Whoever you are, do not even try to attack us. We were always allies of Eurasia.",
 		
-		"neutralHello": "How are you doing?",
+		"neutralHello": "What is your proposal for our glorious nation?",
 		//"neutralLetsHearIt": ["Go on.","What do you say?","You may begin."],
 		//"neutralNo": ["We absolutely refuse.","No!","I refuse."],
 		//"neutralYes": ["Very good.","Of course, yes.","That is very good."],
@@ -24,17 +23,16 @@
 		//"hateNo": ["That is not possible!","We are not agreeing to that!","I beg your pardon?"],
 		//"hateYes": ["That is fine.","That is good enough.","Very well..."],
 		
-		//"afterPeace": "Very well, all that fighting was getting boring anyway.",
-		"tradeRequest": "We bestow you the honor of this trade offer.",
-		"denounced": "The accusations of primitive lifeforms are beneath us.",
-		"declaringfriendship": "Let us become like friends!",
+		"afterPeace": "We do not know what you are talking about. We were never at war with you.",
+		"tradeRequest": "Oceania offers you this offer of good will.",
+		"denounced": "Your denunciation is not acknowledged by us.",
+		"declaringfriendship": "We were always allies!",
 
-		"outerColor": [16,16,16],
-		"innerColor": [255,200,200],
-		"unique": "MANIFEST_DESTINY",
-		"cities": ["The Hive","Q'Throczan","Q'Chovex","Q'Imphet","Q'Omphead","Q'Grecoks","Q'Vrelzieks","Q'Vronens","Q'Aerlae",
-			"Q'Phulnoith","Q'Creved","Q'Xirqen","Q'Gax","Q'Threqals","Q'Bhilmuk","Q'Mazea","Q'Zomirs","Q'Drorkrex","Q'Honkrath",
-			"Q'Zulgra","Q'Vahars","Q'Crindith","Q'Raavraes","Q'Bhoknais","Qho'Qru","Q'Dateatz","Q'Elnad","Q'Izien","Qol'Ell",
-			"Q'Dhihien","Q'Naquiel","Q'Ugneon","Q'Straquks","Q'Nulptr","Q'Ohfahl"]
+		"outerColor": [181, 43, 50],
+		"innerColor": [32, 32, 32],
+		"unique": "WAR_IS_PEACE",
+		"uniques": "[+5 Production] [in all cities]",
+		"cities": ["London", "Washington", "Brasilia", "Jakarta", "Belfast", "New York"] 
+		"spyNames": ["James", "Scarlett", "Mycroft", "Charlotte", "Gwendolyn", "Mr. Eks", "Dr. Grey", "Andrew", "Scott", "Anne"]
 	}
 ]
