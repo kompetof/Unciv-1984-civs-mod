@@ -25,7 +25,7 @@
 		"outerColor": [181, 43, 50],
 		"innerColor": [32, 32, 32],
 		"uniqueName": "WAR_IS_PEACE",
-		"uniques": ["[+5]% Production when at war [in all cities]"],
+		"uniques": ["[+100]% Production when at war [in all cities]"],
 		"cities": ["London", "Washington", "Brasilia", "Jakarta", "Belfast", "New York"],
 		"spyNames": ["James", "Scarlett", "Mycroft", "Charlotte", "Gwendolyn", "Mr. Eks", "Dr. Grey", "Andrew", "Scott", "Anne"]
 	}
