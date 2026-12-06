@@ -3,6 +3,7 @@
 		"name": "Oceania",
 		"leaderName": "Big Brother",
 		"adjective": ["Oceanian"],
+		"startBias": ["Coast", "Avoid [Desert]"],
 		"preferredVictoryType": "Scientific",
 		
 		"startIntroPart1": "BIG BROTHER IS WATCHING YOU!",
@@ -24,9 +25,71 @@
 
 		"outerColor": [181, 43, 50],
 		"innerColor": [32, 32, 32],
-		"uniqueName": "WAR_IS_PEACE",
-		"uniques": ["[+15]% Production when constructing [Gunpowder] units [in all city]"],
-		"cities": ["London", "Washington", "Brasilia", "Jakarta", "Belfast", "New York"],
-		"spyNames": ["James", "Scarlett", "Mycroft", "Charlotte", "Gwendolyn", "Mr. Eks", "Dr. Grey", "Andrew", "Scott", "Anne"]
+		"uniqueName": "WAR IS PEACE",
+		"uniques": ["[+15]% Production when constructing [Gunpowder] units [in all cities]"],
+		"cities": ["London", "Washington", "Brasilia", "Sydney", "Belfast", "New York", "Cape Town", "Antanarivo", "Manchester", "Rio de Janeiro"],
+		"spyNames": ["James", "Scarlett", "Mycroft", "Charlotte", "Gwendolyn", "Mr. Eks", "Dr. Grey", "Andrew", "Scott", "Anne"] //Took the English names for now
+	}, 
+   {
+		"name": "Eurasia",
+		"leaderName": "Leon Trotsky",
+		"adjective": ["Eurasian"],
+	    "startBias": ["Forest", "Avoid [Jungle]"],
+		"preferredVictoryType": "Domination",
+		
+		"startIntroPart1": "Glory to the revolution!",
+		"startIntroPart2": "You - Leon Trotsky have led us from the cradle of the revolution in Leningrad to bringing the revolution to all of Eurasia! However now, pseudo-revolutionaries have encircled us from all sides. May your wisdom and judgement stay strong and rational to defeat the anti-revolutionary serpent around us!",
+		
+		"declaringWar": "We have had enough of your counter-revolutionary activity on our borders and you will not cease them! So now, we will have to do it ourselves!",
+		"attacked": "An open counter-revolution?! The children of Eurasia will make you pay dearly!",
+		"defeated": "The counter-revolution has not prevailed! We will hide in Eurasia's forests and mountains until the counter-revolution fails!",
+		"introduction": "A new counter-revolutionary movement? We will note this.",
+		
+		"neutralHello": "Counter-revolutionaries want to have diplomatic relations with us?",
+
+		"hateHello": "Your activity is closely monitored by us.",
+		
+		"afterPeace": "We agree for peace... to be stronger next time.",
+		"tradeRequest": "What do you say?",
+		"denounced": "Ah, we always welcome an open and tame counter-revolution over a hidden one.",
+		"declaringFriendship": "The enemies of our enemies are our temporary friends.",
+
+		"outerColor": [204, 0, 0],
+		"innerColor": [255, 215, 0],
+		"uniqueName": "Wide is our motherland",
+		// Have to do later. "uniques": ["[+15]% Production when constructing [Gunpowder] units [in all cities]"],
+		"cities": ["Moscow", "Berlin", "Paris", "Istanbul", "Rome", "Kiev", "Warsaw", "Tbilisi", "Astana", "Copenhagen"],
+		"spyNames": ["Alexei", "Lena", "Dmitry", "Anastasia", "Tatiana", "Boris", "Doktor Seriy", "Mikhail", "Natacha", "Zmeya"] //Took the Russian names for now
+	},
+   {
+		"name": "Eastasia",
+		"leaderName": "Zhangji Ta",
+		"adjective": ["Eastasian"],
+	    "startBias": ["Jungle", "River"],
+		"preferredVictoryType": "Cultural",
+		
+		"startIntroPart1": "Eastasia must prevail!",
+		"startIntroPart2": "Your excellency, enemies are all around us. Our revolution has purged the country of internal parasites, but we still are not done yet. The enemies are powerful, and so are we. Dangerous times are ahead of us and we will have to endure with the help of your leadership.",
+		
+		"declaringWar": "You pagans are a threat to our peaceful existence! Prepare to die!",
+		"attacked": "Attack us? The Eastasian rivers will turn your armies to nothing!",
+		"defeated": "Is... is this really the end?... The Gods will punish me for this...",
+		"introduction": "Another pagan enemy of Eastasia.",
+		
+		"neutralHello": "Will this diplomatic meeting contribute to peace?",
+
+		"hateHello": "Leave us alone and you will not be harmed.",
+		
+		"afterPeace": "Finally, peace for our time!",
+		"tradeRequest": "We see no reason for you to not accept this offer.",
+		"denounced": "Denounce us? For what?!",
+		"declaringFriendship": "We are a friendly nation.",
+
+		"outerColor": [46, 94, 62],
+		"innerColor": [0, 0, 0],
+		"uniqueName": "Fortress Eastasia",
+		// Have to do later. "uniques": ["[+15]% Production when constructing [Gunpowder] units [in all cities]"],
+		"cities": ["Beijing", "Tokyo", "Bangkok", "Ulaanbaatar", "Sapporo", "Shanghai", "Hanoi", "Tianjin", "Nagasaki", "Phnom Penh"],
+		"spyNames": ["Li", "Chen", "Zhang", "Liu", "Yang", "Huang", "Zhao", "Wu", "Zhou", "Sun"] //Took the Chinese names for now
 	}
 ]
